@@ -10,7 +10,7 @@ Aplikasi web berbasis framework Laravel untuk mengelola inventaris koleksi buku 
 ## Cara Menjalankan Proyek Secara Lokal
 1. Clone repositori ini ke folder `C:\laragon\www\`:
    ```bash
-   git clone [https://github.com/USERNAME_KAMU/pertemuan18-laravel.git](https://github.com/USERNAME_KAMU/pertemuan18-laravel.git)
+   git clone [https://github.com/rosmawatity-maker/pertemuan18-laravel.git](https://github.com/USERNAME_KAMU/pertemuan18-laravel.git)
    ```
 2. Masuk ke direktori proyek dan instal dependensi Composer:
    ```bash
