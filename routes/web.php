@@ -17,3 +17,7 @@ Route::prefix('laporan-buku')->group(function () {
     Route::get('/pdf', [LaporanBukuController::class, 'exportPdf']);
     Route::get('/excel', [LaporanBukuController::class, 'exportExcel']);
 });
+
+Route::get('/kontak', function () {
+    return view('kontak');
+});
